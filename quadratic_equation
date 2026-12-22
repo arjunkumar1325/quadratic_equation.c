@@ -1,0 +1,40 @@
+#include <stdio.h>
+#include <math.h>
+int main()
+{
+    float a,b,c,root1,root2,disc,imag,real;
+    printf("enter the co-eeffients (a,b and c) :");
+    scanf("%f%f%f",&a,&b,&c);
+    if(a==0&&b==0)
+    {
+      printf("invlid co-efficients \n");
+    }
+    else if(a==0)
+    {
+      root1=-c/b;
+      printf("linear equation with root :%f\n",root1);
+    }
+    else 
+    {
+      disc=b*b-4*a*c;
+      printf("discriminent:%f\n",disc);
+      if(disc>0)
+      {
+        root1=(-b+sqrt(disc))/(2*a);
+        root2=(-b-sqrt(disc))/(2*a);
+        printf("Two distint real roots :%f and %f\n", root1,root2);
+      }
+      else if (disc==0)
+      {
+        root1=-b/(2*a)
+        printf("the real root : %f\n",root1);
+      }
+      else
+      {
+        real=-b/(a*2)  ;
+        imag=sqrt(disc)/(2*a);
+        printf("complex roots : %f+%f and %f-%f ",real,imag,real,imag);
+      }
+    }
+    return 0;
+  }
